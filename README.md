@@ -35,6 +35,7 @@ A consolidated archive of my applications and small web projects.
 | [`tastytrails`](./apps/tastytrails) | Recipe finder — browse, search, recipe details |
 | [`testorix`](./apps/testorix) | Postman-like HTTP API testing tool |
 | [`tier-list`](./apps/tier-list) | Drag-and-drop tier-list builder |
+| [`zero-hunger-app`](./apps/zero-hunger-app) | Food and money donations between donors and organizations, with real-time chat (React, Express, MongoDB, Socket.IO) |
 | [`aora`](./apps/aora) | React Native starter for a video-social app (scaffold) |
 
 ## Web utilities (`web/`)
