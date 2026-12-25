@@ -6,7 +6,7 @@ A consolidated archive of my applications and small web projects.
 - **`web/`** — small single-purpose web utilities, grouped by category.
 
 > Apps I'm actively developing live in their own repos: **vidbite** (AI video summarizer),
-> **livepolls** (real-time polling), **convo** (real-time chat), **medease** (healthcare + AI),
+> **livepolls** (real-time polling), **medease** (healthcare + AI),
 > **silhouette** (photo background remover).
 
 ## Apps (`apps/`)
@@ -17,9 +17,11 @@ A consolidated archive of my applications and small web projects.
 | [`aura`](./apps/aura) | Wallpaper / stock-image browser (Pixabay) |
 | [`budget-tracker`](./apps/budget-tracker) | Personal budgeting — budgets, expenses, totals |
 | [`codesnap`](./apps/codesnap) | Code-screenshot generator (Carbon / ray.so style) |
+| [`convo`](./apps/convo) | Real-time 1:1 chat — presence, typing, file sharing; web and desktop (React, Appwrite, Electron) |
 | [`echo`](./apps/echo) | Mobile chat — Firebase auth, rooms, real-time messaging |
 | [`ecommerce-dashboard`](./apps/ecommerce-dashboard) | E-commerce admin dashboard UI |
 | [`filexfer`](./apps/filexfer) | File storage / transfer dashboard (upload, files, favourites, trash, share) |
+| [`go-todo-list`](./apps/go-todo-list) | Multi-user todo app rendered on the server (Go, Echo, templ, HTMX, MySQL) |
 | [`insignia`](./apps/insignia) | Logo / icon maker studio (color, size, gradient) |
 | [`interview-scheduler`](./apps/interview-scheduler) | Schedule / edit interviews on a calendar, per-user accounts |
 | [`job`](./apps/job) | Mobile job-search app (browse, search, job details) |
@@ -29,6 +31,7 @@ A consolidated archive of my applications and small web projects.
 | [`pdfwhisper`](./apps/pdfwhisper) | Chat-with-your-PDF (RAG over uploaded PDFs) |
 | [`pensieve-a-notes`](./apps/pensieve-a-notes) | Markdown notes with tagging |
 | [`placepin`](./apps/placepin) | Nearby-places discovery on Google Maps |
+| [`rungo`](./apps/rungo) | Desktop playground that runs Go code locally (Vue, Electron, WIP) |
 | [`solace`](./apps/solace) | Movie / TV browsing app |
 | [`speedsearch`](./apps/speedsearch) | Fast prefix-autocomplete search demo |
 | [`task-manager`](./apps/task-manager) | To-do / task manager (WIP) |
