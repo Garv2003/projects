@@ -7,7 +7,7 @@ A consolidated archive of my applications and small web projects.
 
 > Apps I'm actively developing live in their own repos: **vidbite** (AI video summarizer),
 > **livepolls** (real-time polling), **convo** (real-time chat), **medease** (healthcare + AI),
-> **silhouette** (photo background remover), **textmeld** (markdown editor).
+> **silhouette** (photo background remover).
 
 ## Apps (`apps/`)
 
@@ -34,6 +34,7 @@ A consolidated archive of my applications and small web projects.
 | [`task-manager`](./apps/task-manager) | To-do / task manager (WIP) |
 | [`tastytrails`](./apps/tastytrails) | Recipe finder — browse, search, recipe details |
 | [`testorix`](./apps/testorix) | Postman-like HTTP API testing tool |
+| [`textmeld`](./apps/textmeld) | Markdown editor with live preview, accounts and saved documents (Next.js, Supabase) |
 | [`tier-list`](./apps/tier-list) | Drag-and-drop tier-list builder |
 | [`zero-hunger-app`](./apps/zero-hunger-app) | Food and money donations between donors and organizations, with real-time chat (React, Express, MongoDB, Socket.IO) |
 | [`aora`](./apps/aora) | React Native starter for a video-social app (scaffold) |
